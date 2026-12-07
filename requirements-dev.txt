@@ -1,0 +1,3 @@
+# Only needed to regenerate the synthetic sample PDF (scripts/make_sample_policies.py).
+-r requirements-local.txt
+reportlab==5.1.3

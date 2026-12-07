@@ -1,0 +1,4 @@
+# PolicyIQ - local development profile (adds local MiniLM embeddings).
+-r requirements.txt
+sentence-transformers==6.3.0
+langchain-huggingface==1.3.0
