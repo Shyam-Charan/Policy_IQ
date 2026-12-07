@@ -1,0 +1,113 @@
+[
+  {
+    "filename": "travel_v2.pdf",
+    "document_id": "travel_v2",
+    "metadata": {
+      "document_name": "Travel Policy",
+      "policy_key": "travel",
+      "version": "2",
+      "effective_date": "2025-01-01",
+      "approval_status": "approved",
+      "allowed_roles": [
+        "employee",
+        "auditor",
+        "admin"
+      ]
+    }
+  },
+  {
+    "filename": "travel_v1.txt",
+    "document_id": "travel_v1",
+    "metadata": {
+      "document_name": "Travel Policy",
+      "policy_key": "travel",
+      "version": "1",
+      "effective_date": "2023-01-01",
+      "approval_status": "superseded",
+      "allowed_roles": [
+        "employee",
+        "auditor",
+        "admin"
+      ]
+    }
+  },
+  {
+    "filename": "leave_v1.docx",
+    "document_id": "leave_v1",
+    "metadata": {
+      "document_name": "Leave Policy",
+      "policy_key": "leave",
+      "version": "1",
+      "effective_date": "2023-04-01",
+      "approval_status": "superseded",
+      "allowed_roles": [
+        "employee",
+        "auditor",
+        "admin"
+      ]
+    }
+  },
+  {
+    "filename": "leave_v2.docx",
+    "document_id": "leave_v2",
+    "metadata": {
+      "document_name": "Leave Policy",
+      "policy_key": "leave",
+      "version": "2",
+      "effective_date": "2025-04-01",
+      "approval_status": "approved",
+      "allowed_roles": [
+        "employee",
+        "auditor",
+        "admin"
+      ]
+    }
+  },
+  {
+    "filename": "infosec_v1.docx",
+    "document_id": "infosec_v1",
+    "metadata": {
+      "document_name": "Information Security Policy",
+      "policy_key": "infosec",
+      "version": "1.0",
+      "effective_date": "2024-06-01",
+      "approval_status": "approved",
+      "allowed_roles": [
+        "employee",
+        "auditor",
+        "admin"
+      ]
+    }
+  },
+  {
+    "filename": "remote_work_draft.txt",
+    "document_id": "remote_work_draft",
+    "metadata": {
+      "document_name": "Remote Work Policy",
+      "policy_key": "remote_work",
+      "version": "0.9-draft",
+      "effective_date": null,
+      "approval_status": "unknown",
+      "allowed_roles": [
+        "employee",
+        "auditor",
+        "admin"
+      ]
+    }
+  },
+  {
+    "filename": "audit_evidence_sop.pdf",
+    "document_id": "audit_evidence_sop",
+    "metadata": {
+      "document_name": "Internal Audit Evidence Retention SOP",
+      "policy_key": "audit_evidence",
+      "version": "3",
+      "effective_date": "2024-10-01",
+      "approval_status": "approved",
+      "allowed_roles": [
+        "auditor",
+        "admin"
+      ]
+    }
+  }
+]
