@@ -15,6 +15,7 @@ from shared.schemas import DocumentMeta, Role, UserContext
 # username -> (role, name of the config attribute holding the password)
 _ACCOUNTS: dict[str, tuple[Role, str]] = {
     "admin": ("admin", "DEMO_ADMIN_PASSWORD"),
+    "policyiq": ("admin", "DEMO_ADMIN_PASSWORD"),  # team demo login, full admin access
     "employee": ("employee", "DEMO_EMPLOYEE_PASSWORD"),
     "auditor": ("auditor", "DEMO_AUDITOR_PASSWORD"),
 }
