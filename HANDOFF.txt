@@ -1,0 +1,31 @@
+PolicyIQ - M5_frontend (Frontend & deployment engineer)
+==========================================
+
+This package contains your part of PolicyIQ: app.py frontend .streamlit
+Merge order on main: M1 integration -> M3 retrieval -> M2 ai -> M4 services -> M5 frontend.
+Your code imports shared/ (M1), so tests only fully pass after the earlier parts are merged.
+
+1. Make sure you have write access to https://github.com/Shyam-Charan/Policy_IQ
+   (the repo owner adds you under Settings -> Collaborators).
+2. On YOUR laptop, signed in with YOUR GitHub account:
+
+   git clone https://github.com/Shyam-Charan/Policy_IQ.git
+   cd Policy_IQ
+   git config user.name  "<your name>"
+   git config user.email "<your GitHub email>"
+   git switch main
+   git pull
+   git switch -c feature/frontend
+
+3. Unzip this package INTO the Policy_IQ folder (keep the folder structure).
+   Delete this HANDOFF.txt from the repo folder afterwards.
+4. Read every file in your part - you will be asked to explain it in the demo.
+5. Commit only your paths and push:
+
+   git add app.py frontend .streamlit
+   git commit -m "M5: <describe your module>"
+   git push -u origin feature/frontend
+
+6. On GitHub, open a pull request from feature/frontend into main.
+
+Never commit .env or real API keys. Setup and run instructions are in README.md (M1 part).
