@@ -1,0 +1,13 @@
+streamlit
+pydantic>=2.0
+python-dotenv
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+chromadb
+pypdf
+python-docx
+numpy
+pytest
