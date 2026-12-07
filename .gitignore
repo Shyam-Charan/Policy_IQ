@@ -1,10 +1,20 @@
+# Secrets
 .env
-*.db
-*.sqlite3
-chroma_db/
-__pycache__/
-*.py[cod]
+.streamlit/secrets.toml
+# Environments
 .venv/
 venv/
+# Runtime data (rebuildable)
+storage/
+*.db
+*.sqlite3
+# Python / tooling
+__pycache__/
+*.py[cod]
 .pytest_cache/
-.DS_Store
+.coverage
+htmlcov/
+# Internal planning documents must not be published
+*.internal.pdf
+hack_working_om.pdf
+PolicyIQ_Master_Implementation_and_Integration.pdf

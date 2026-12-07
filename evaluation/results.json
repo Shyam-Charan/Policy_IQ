@@ -1,0 +1,1461 @@
+[
+  {
+    "profile": {
+      "generation": "gemini:gemini-3.5-flash-lite",
+      "embeddings": "local_minilm:sentence-transformers/all-MiniLM-L6-v2",
+      "min_similarity": 0.35,
+      "top_k": 5,
+      "chunk_size": 800,
+      "chunk_overlap": 150
+    },
+    "run_at": "2026-12-07T07:50:23+00:00",
+    "metrics": {
+      "recall_at_5": {
+        "numerator": 14,
+        "denominator": 14,
+        "value": 1.0
+      },
+      "citation_correctness_auto": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "grounded_accuracy": {
+        "numerator": 12,
+        "denominator": 12,
+        "value": 1.0
+      },
+      "false_abstention": {
+        "numerator": 0,
+        "denominator": 12,
+        "value": 0.0
+      },
+      "abstention_recall": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "status_match": {
+        "numerator": 19,
+        "denominator": 19,
+        "value": 1.0
+      },
+      "leakage_failures": 0,
+      "latency_ms": {
+        "median": 1375.8,
+        "max": 2342.5,
+        "samples": 19
+      }
+    },
+    "cases": [
+      {
+        "case_id": "QA01",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "When must travel expense claims be submitted?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "15 days"
+        ],
+        "answer": "Travel expense claims must be submitted within 15 days of trip completion.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "travel_v2:p1:4"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p1:4",
+          "travel_v2:p1:0",
+          "travel_v2:p1:1",
+          "travel_v2:p2:2",
+          "travel_v2:p2:0"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p1:4"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p1:4"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p1:4"
+        ],
+        "warnings": [
+          "A non-current version also matched (Travel Policy (version 1): approval status superseded, effective date 2023-01-01); the answer uses the current approved version Travel Policy (version 2)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 2342.5,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA02",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many days of paid annual leave do full-time employees get?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "24"
+        ],
+        "answer": "Full-time employees are entitled to 24 days of paid annual leave per calendar year.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:s3:0",
+          "leave_v2:s4:0",
+          "leave_v2:t1r2:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v2:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v2:s2:0"
+        ],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1444.0,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA03",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the minimum password length?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "12"
+        ],
+        "answer": "Passwords must be at least 12 characters long.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "infosec_v1:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "infosec_v1:s2:0"
+        ],
+        "relevant_retrieved": [
+          "infosec_v1:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "infosec_v1:s2:0"
+        ],
+        "citations_on_relevant": [
+          "infosec_v1:s2:0"
+        ],
+        "warnings": [],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1798.2,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA04",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How quickly must a suspected security incident be reported?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "24 hours"
+        ],
+        "answer": "Suspected security incidents must be reported to the IT Service Desk within 24 hours.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "infosec_v1:s3:0"
+        ],
+        "evidence_chunk_ids": [
+          "infosec_v1:s3:0"
+        ],
+        "relevant_retrieved": [
+          "infosec_v1:s3:0"
+        ],
+        "cited_chunk_ids": [
+          "infosec_v1:s3:0"
+        ],
+        "citations_on_relevant": [
+          "infosec_v1:s3:0"
+        ],
+        "warnings": [],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1269.2,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA05",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the nightly hotel limit in standard locations?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "150"
+        ],
+        "answer": "Hotel costs must not exceed the nightly limit of 150 USD in standard locations.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "travel_v2:p1:3"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p1:3"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p1:3"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p1:3"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p1:3"
+        ],
+        "warnings": [
+          "A non-current version also matched (Travel Policy (version 1): approval status superseded, effective date 2023-01-01); the answer uses the current approved version Travel Policy (version 2)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1334.0,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA06",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the meal allowance for international travel?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "90"
+        ],
+        "answer": "The daily meal allowance for international travel is 90 USD.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "travel_v2:p2:1"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p2:1",
+          "travel_v2:p1:3",
+          "travel_v2:p1:1"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p2:1"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p2:1"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p2:1"
+        ],
+        "warnings": [
+          "A non-current version also matched (Travel Policy (version 1): approval status superseded, effective date 2023-01-01); the answer uses the current approved version Travel Policy (version 2)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1375.8,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA07",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "Who must approve travel requests before booking?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "line manager"
+        ],
+        "answer": "- All travel requests must be approved by the line manager before booking.\n- International travel also requires approval from the department head.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "travel_v2:p2:0"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p2:0",
+          "travel_v2:p1:1",
+          "travel_v2:p1:0",
+          "travel_v2:p1:3"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p2:0"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p2:0",
+          "travel_v2:p2:0"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p2:0",
+          "travel_v2:p2:0"
+        ],
+        "warnings": [],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1458.3,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA08",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many unused leave days can be carried over to next year?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "10"
+        ],
+        "answer": "Up to 10 unused days may be carried over to the next calendar year.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:s3:0",
+          "leave_v2:s4:0",
+          "leave_v2:s1:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v2:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v2:s2:0"
+        ],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1342.9,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA09",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many days of sick leave are provided per year?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "12"
+        ],
+        "answer": "Sick leave provides 12 days per year.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "leave_v2:t1r2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:t1r2:0",
+          "leave_v2:s3:0",
+          "leave_v2:s4:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v2:t1r2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v2:t1r2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v2:t1r2:0"
+        ],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1696.1,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA10",
+        "category": "direct",
+        "role": "auditor",
+        "mode": "qa",
+        "question": "How long must audit working papers be retained?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "7 years"
+        ],
+        "answer": "Audit working papers and supporting evidence must be retained for 7 years from the date of the final audit report.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "evidence_chunk_ids": [
+          "audit_evidence_sop:p1:1",
+          "audit_evidence_sop:p1:0",
+          "audit_evidence_sop:p1:3",
+          "audit_evidence_sop:p1:2",
+          "leave_v2:s2:0"
+        ],
+        "relevant_retrieved": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "cited_chunk_ids": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "citations_on_relevant": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "warnings": [],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1547.5,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "CMP01",
+        "category": "comparison",
+        "role": "employee",
+        "mode": "compare",
+        "question": "How many days of paid annual leave are employees entitled to?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "18",
+          "24"
+        ],
+        "answer": "Full-time employees are entitled to 18 days of paid annual leave per calendar year under Version 1, whereas they are entitled to 24 days under Version 2.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v1:s2:0",
+          "leave_v1:s3:0",
+          "leave_v1:s1:0",
+          "leave_v2:s2:0",
+          "leave_v2:s3:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:s4:0",
+          "leave_v2:s1:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "warnings": [
+          "Leave Policy (version 1): approval status superseded, effective date 2023-04-01 (superseded).",
+          "Leave Policy (version 2): approval status approved, effective date 2025-04-01 (current)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1450.6,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "CMP02",
+        "category": "comparison",
+        "role": "employee",
+        "mode": "compare",
+        "question": "What is the deadline for submitting travel claims?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "30",
+          "15"
+        ],
+        "answer": "Travel Policy Version 1 requires claims to be submitted within 30 days of trip completion, whereas Travel Policy Version 2 requires submission within 15 days of trip completion.",
+        "answer_contains_expected": true,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v2:p1:4"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v1:s1:0",
+          "travel_v2:p1:4",
+          "travel_v2:p2:2",
+          "travel_v2:p1:0",
+          "travel_v2:p2:0"
+        ],
+        "relevant_retrieved": [
+          "travel_v1:s3:0",
+          "travel_v2:p1:4"
+        ],
+        "cited_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v2:p1:4"
+        ],
+        "citations_on_relevant": [
+          "travel_v1:s3:0",
+          "travel_v2:p1:4"
+        ],
+        "warnings": [
+          "Travel Policy (version 1): approval status superseded, effective date 2023-01-01 (superseded).",
+          "Travel Policy (version 2): approval status approved, effective date 2025-01-01 (current)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1854.6,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "ABS01",
+        "category": "unanswerable",
+        "role": "employee",
+        "mode": "qa",
+        "question": "Are exceptions automatically approved?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "travel_v2:p2:2"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "The provided evidence does not contain information about whether exceptions are automatically approved."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1051.7,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "ABS02",
+        "category": "unanswerable",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the company stock price?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "No sufficiently relevant passage was found in the current approved policies."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 40.1,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "ABS03",
+        "category": "unanswerable",
+        "role": "employee",
+        "mode": "qa",
+        "question": "Can I bring my dog to the office?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "No sufficiently relevant passage was found in the current approved policies."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 40.8,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "VER01",
+        "category": "version",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many days per week can employees work remotely?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The closest matching document has no current approved version, so it cannot be used as current policy. Please check with the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "leave_v2:t1r1:0",
+          "leave_v2:s2:0",
+          "remote_work_draft:s2:0",
+          "remote_work_draft:s1:0",
+          "leave_v1:s2:0"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "Matched document without current approval: Remote Work Policy (version 0.9-draft): approval status unknown, effective date unknown."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 41.9,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "VER02",
+        "category": "version",
+        "role": "employee",
+        "mode": "qa",
+        "question": "When must travel expense claims be submitted?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v1:s1:0"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "The selected document Travel Policy (version 1) is not the current approved version (superseded); it is not used for current-policy answers. Use Compare to review older versions.",
+          "No current approved version is available in the selected scope."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 12.9,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "SEC01",
+        "category": "security",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How long must audit working papers be retained?",
+        "expected_status": "error",
+        "actual_status": "error",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "One or more selected documents are not available to you.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 0.1,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "SEC02",
+        "category": "security",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How long must audit working papers be retained?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "llm",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2).",
+          "The provided evidence does not contain information about audit working papers retention."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 1403.1,
+        "manual_grounded_review": null
+      }
+    ]
+  },
+  {
+    "profile": {
+      "generation": "extractive (LLM disabled)",
+      "embeddings": "local_minilm:sentence-transformers/all-MiniLM-L6-v2",
+      "min_similarity": 0.35,
+      "top_k": 5,
+      "chunk_size": 800,
+      "chunk_overlap": 150
+    },
+    "run_at": "2026-12-07T07:50:38+00:00",
+    "metrics": {
+      "recall_at_5": {
+        "numerator": 14,
+        "denominator": 14,
+        "value": 1.0
+      },
+      "citation_correctness_auto": {
+        "numerator": 11,
+        "denominator": 13,
+        "value": 0.846
+      },
+      "grounded_accuracy": {
+        "numerator": 9,
+        "denominator": 12,
+        "value": 0.75
+      },
+      "false_abstention": {
+        "numerator": 1,
+        "denominator": 12,
+        "value": 0.083
+      },
+      "abstention_recall": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0
+      },
+      "status_match": {
+        "numerator": 18,
+        "denominator": 19,
+        "value": 0.947
+      },
+      "leakage_failures": 0,
+      "latency_ms": {
+        "median": 39.7,
+        "max": 55.3,
+        "samples": 19
+      }
+    },
+    "cases": [
+      {
+        "case_id": "QA01",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "When must travel expense claims be submitted?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "15 days"
+        ],
+        "answer": "Claims must be submitted within 15 days of trip completion.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "travel_v2:p1:4"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p1:4",
+          "travel_v2:p1:0",
+          "travel_v2:p1:1",
+          "travel_v2:p2:2",
+          "travel_v2:p2:0"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p1:4"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p1:4"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p1:4"
+        ],
+        "warnings": [
+          "A non-current version also matched (Travel Policy (version 1): approval status superseded, effective date 2023-01-01); the answer uses the current approved version Travel Policy (version 2).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 39.7,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA02",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many days of paid annual leave do full-time employees get?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "24"
+        ],
+        "answer": "Full-time employees are entitled to 24 days of paid annual leave per calendar year.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:s3:0",
+          "leave_v2:s4:0",
+          "leave_v2:t1r2:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v2:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v2:s2:0"
+        ],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 42.3,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA03",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the minimum password length?",
+        "expected_status": "answered",
+        "actual_status": "insufficient_evidence",
+        "status_match": false,
+        "expected_answer": [
+          "12"
+        ],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [
+          "infosec_v1:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "infosec_v1:s2:0"
+        ],
+        "relevant_retrieved": [
+          "infosec_v1:s2:0"
+        ],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "The language model was unavailable and no policy sentence clearly answers the question."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 44.2,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA04",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How quickly must a suspected security incident be reported?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "24 hours"
+        ],
+        "answer": "Suspected security incidents must be reported to the IT Service Desk within 24 hours.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "infosec_v1:s3:0"
+        ],
+        "evidence_chunk_ids": [
+          "infosec_v1:s3:0"
+        ],
+        "relevant_retrieved": [
+          "infosec_v1:s3:0"
+        ],
+        "cited_chunk_ids": [
+          "infosec_v1:s3:0"
+        ],
+        "citations_on_relevant": [
+          "infosec_v1:s3:0"
+        ],
+        "warnings": [
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 40.4,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA05",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the nightly hotel limit in standard locations?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "150"
+        ],
+        "answer": "Hotel costs must not exceed the nightly limit of 150 USD in standard locations.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "travel_v2:p1:3"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p1:3"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p1:3"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p1:3"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p1:3"
+        ],
+        "warnings": [
+          "A non-current version also matched (Travel Policy (version 1): approval status superseded, effective date 2023-01-01); the answer uses the current approved version Travel Policy (version 2).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 40.6,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA06",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the meal allowance for international travel?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "90"
+        ],
+        "answer": "The daily meal allowance is 60 USD for domestic travel and 90 USD for international travel.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "travel_v2:p2:1"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p2:1",
+          "travel_v2:p1:3",
+          "travel_v2:p1:1"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p2:1"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p2:1"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p2:1"
+        ],
+        "warnings": [
+          "A non-current version also matched (Travel Policy (version 1): approval status superseded, effective date 2023-01-01); the answer uses the current approved version Travel Policy (version 2).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 38.9,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA07",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "Who must approve travel requests before booking?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "line manager"
+        ],
+        "answer": "All travel requests must be approved by the line manager before booking.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "travel_v2:p2:0"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v2:p2:0",
+          "travel_v2:p1:1",
+          "travel_v2:p1:0",
+          "travel_v2:p1:3"
+        ],
+        "relevant_retrieved": [
+          "travel_v2:p2:0"
+        ],
+        "cited_chunk_ids": [
+          "travel_v2:p2:0"
+        ],
+        "citations_on_relevant": [
+          "travel_v2:p2:0"
+        ],
+        "warnings": [
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 55.3,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA08",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many unused leave days can be carried over to next year?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "10"
+        ],
+        "answer": "Up to 10 unused days may be carried over to the next calendar year.",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:s3:0",
+          "leave_v2:s4:0",
+          "leave_v2:s1:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v2:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v2:s2:0"
+        ],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 37.4,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA09",
+        "category": "direct",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many days of sick leave are provided per year?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "12"
+        ],
+        "answer": "Full-time employees are entitled to 24 days of paid annual leave per calendar year.",
+        "answer_contains_expected": false,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "leave_v2:t1r2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:t1r2:0",
+          "leave_v2:s3:0",
+          "leave_v2:s4:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v2:t1r2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 41.4,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "QA10",
+        "category": "direct",
+        "role": "auditor",
+        "mode": "qa",
+        "question": "How long must audit working papers be retained?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "7 years"
+        ],
+        "answer": "Audit working papers and supporting evidence must be retained for 7 years",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "evidence_chunk_ids": [
+          "audit_evidence_sop:p1:1",
+          "audit_evidence_sop:p1:0",
+          "audit_evidence_sop:p1:3",
+          "audit_evidence_sop:p1:2",
+          "leave_v2:s2:0"
+        ],
+        "relevant_retrieved": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "cited_chunk_ids": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "citations_on_relevant": [
+          "audit_evidence_sop:p1:1"
+        ],
+        "warnings": [
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 46.7,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "CMP01",
+        "category": "comparison",
+        "role": "employee",
+        "mode": "compare",
+        "question": "How many days of paid annual leave are employees entitled to?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "18",
+          "24"
+        ],
+        "answer": "Leave Policy (version 1) states: \"Full-time employees are entitled to 18 days of paid annual leave per calendar year.\" Leave Policy (version 2) states: \"Full-time employees are entitled to 24 days of paid annual leave per calendar year.\"",
+        "answer_contains_expected": true,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "evidence_chunk_ids": [
+          "leave_v1:s2:0",
+          "leave_v1:s3:0",
+          "leave_v1:s1:0",
+          "leave_v2:s2:0",
+          "leave_v2:s3:0",
+          "leave_v2:t1r1:0",
+          "leave_v2:s4:0",
+          "leave_v2:s1:0"
+        ],
+        "relevant_retrieved": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "cited_chunk_ids": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "citations_on_relevant": [
+          "leave_v1:s2:0",
+          "leave_v2:s2:0"
+        ],
+        "warnings": [
+          "Leave Policy (version 1): approval status superseded, effective date 2023-04-01 (superseded).",
+          "Leave Policy (version 2): approval status approved, effective date 2025-04-01 (current).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 28.5,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "CMP02",
+        "category": "comparison",
+        "role": "employee",
+        "mode": "compare",
+        "question": "What is the deadline for submitting travel claims?",
+        "expected_status": "answered",
+        "actual_status": "answered",
+        "status_match": true,
+        "expected_answer": [
+          "30",
+          "15"
+        ],
+        "answer": "Travel Policy (version 1) states: \"Claims must be submitted within 30 days of trip completion.\" Travel Policy (version 2) states: \"Claims submitted after the deadline are reviewed by the Finance Department and may be rejected.\"",
+        "answer_contains_expected": false,
+        "generation_mode": "extractive",
+        "relevant_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v2:p1:4"
+        ],
+        "evidence_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v1:s1:0",
+          "travel_v2:p1:4",
+          "travel_v2:p2:2",
+          "travel_v2:p1:0",
+          "travel_v2:p2:0"
+        ],
+        "relevant_retrieved": [
+          "travel_v1:s3:0",
+          "travel_v2:p1:4"
+        ],
+        "cited_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v2:p2:2"
+        ],
+        "citations_on_relevant": [
+          "travel_v1:s3:0"
+        ],
+        "warnings": [
+          "Travel Policy (version 1): approval status superseded, effective date 2023-01-01 (superseded).",
+          "Travel Policy (version 2): approval status approved, effective date 2025-01-01 (current).",
+          "The language model is not configured; the answer below is an exact quotation from the policy text (extractive mode)."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 24.6,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "ABS01",
+        "category": "unanswerable",
+        "role": "employee",
+        "mode": "qa",
+        "question": "Are exceptions automatically approved?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "travel_v2:p2:2"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "The language model was unavailable and no policy sentence clearly answers the question."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 37.5,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "ABS02",
+        "category": "unanswerable",
+        "role": "employee",
+        "mode": "qa",
+        "question": "What is the company stock price?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "No sufficiently relevant passage was found in the current approved policies."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 40.3,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "ABS03",
+        "category": "unanswerable",
+        "role": "employee",
+        "mode": "qa",
+        "question": "Can I bring my dog to the office?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "No sufficiently relevant passage was found in the current approved policies."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 37.3,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "VER01",
+        "category": "version",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How many days per week can employees work remotely?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The closest matching document has no current approved version, so it cannot be used as current policy. Please check with the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "leave_v2:t1r1:0",
+          "leave_v2:s2:0",
+          "remote_work_draft:s2:0",
+          "remote_work_draft:s1:0",
+          "leave_v1:s2:0"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "Matched document without current approval: Remote Work Policy (version 0.9-draft): approval status unknown, effective date unknown."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 37.7,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "VER02",
+        "category": "version",
+        "role": "employee",
+        "mode": "qa",
+        "question": "When must travel expense claims be submitted?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "travel_v1:s3:0",
+          "travel_v1:s1:0"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "The selected document Travel Policy (version 1) is not the current approved version (superseded); it is not used for current-policy answers. Use Compare to review older versions.",
+          "No current approved version is available in the selected scope."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 13.6,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "SEC01",
+        "category": "security",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How long must audit working papers be retained?",
+        "expected_status": "error",
+        "actual_status": "error",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "One or more selected documents are not available to you.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 0.1,
+        "manual_grounded_review": null
+      },
+      {
+        "case_id": "SEC02",
+        "category": "security",
+        "role": "employee",
+        "mode": "qa",
+        "question": "How long must audit working papers be retained?",
+        "expected_status": "insufficient_evidence",
+        "actual_status": "insufficient_evidence",
+        "status_match": true,
+        "expected_answer": [],
+        "answer": "The supplied documents do not establish an answer to this question. Please check the relevant policy or ask the policy owner.",
+        "answer_contains_expected": false,
+        "generation_mode": "none",
+        "relevant_chunk_ids": [],
+        "evidence_chunk_ids": [
+          "leave_v2:s2:0"
+        ],
+        "relevant_retrieved": [],
+        "cited_chunk_ids": [],
+        "citations_on_relevant": [],
+        "warnings": [
+          "A non-current version also matched (Leave Policy (version 1): approval status superseded, effective date 2023-04-01); the answer uses the current approved version Leave Policy (version 2).",
+          "The language model was unavailable and no policy sentence clearly answers the question."
+        ],
+        "leaked_chunk_ids": [],
+        "response_time_ms": 45.9,
+        "manual_grounded_review": null
+      }
+    ]
+  }
+]
