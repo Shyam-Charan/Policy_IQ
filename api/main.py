@@ -15,6 +15,7 @@ import threading
 from dataclasses import dataclass
 
 from fastapi import Depends, FastAPI, Header, HTTPException, status
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
 from ingestion.vector_store import IndexRegistry, create_registry
@@ -96,7 +97,7 @@ async def policy_error_handler(_, exc: PolicyError):
         "provider_error": status.HTTP_503_SERVICE_UNAVAILABLE,
         "storage_error": status.HTTP_500_INTERNAL_SERVER_ERROR,
     }
-    return __import__("fastapi").responses.JSONResponse(
+    return JSONResponse(
         status_code=mapping.get(exc.code, status.HTTP_500_INTERNAL_SERVER_ERROR),
         content={"detail": exc.message, "code": exc.code},
     )
