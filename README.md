@@ -194,6 +194,25 @@ version and security) for the Gemini and extractive profiles and writes
 The extractive profile scored lower (grounded accuracy 9/12); the report explains why. The test
 set is small and synthetic, so treat these numbers as an end-to-end check, not a benchmark.
 
+## HTTP API (v2.0 development branch)
+
+A FastAPI adapter is being developed on the `resume-ready/policyiq-v2` branch. It reuses
+the existing policy service for authorization, version selection, retrieval, evidence
+validation and audit persistence; it does not duplicate the RAG logic.
+
+To run the API locally, install the optional API profile and start Uvicorn:
+
+```bash
+python -m pip install -r requirements-api.txt
+uvicorn api.main:app --reload
+```
+
+Interactive API documentation: `http://127.0.0.1:8000/docs`.
+
+See [docs/API.md](docs/API.md) for endpoints, authentication flow, limitations and
+security assumptions. The API session layer is process-local demo authentication,
+not production SSO. The original Streamlit application remains available.
+
 ## Development notes
 
 - `scripts/make_sample_policies.py` regenerates the synthetic sample set (needs
