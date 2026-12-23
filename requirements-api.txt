@@ -1,0 +1,5 @@
+# Optional HTTP API profile. Existing Streamlit dependencies remain available.
+-r requirements-local.txt
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+httpx==0.28.1
